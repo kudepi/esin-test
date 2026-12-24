@@ -1,0 +1,1392 @@
+{
+ "marka": "esin",
+ "kur_anlik": {
+  "kur": 51.4918,
+  "tarih": "2026-12-23",
+  "kaynak": "TCMB döviz satış"
+ },
+ "renkler": {
+  "buz": {
+   "ad": "Buz",
+   "govde": "#97c9d8",
+   "cerceve": "#a9cbd4",
+   "art": [
+    "#dcebee",
+    "#8fb9c4",
+    "#2f6674",
+    "#ff5a1f"
+   ]
+  },
+  "petrol": {
+   "ad": "Petrol",
+   "govde": "#1f4149",
+   "cerceve": "#4a6a71",
+   "art": [
+    "#0e2a31",
+    "#2e6d78",
+    "#9cd0cf",
+    "#ff8a4c"
+   ]
+  },
+  "ikaz": {
+   "ad": "İkaz",
+   "govde": "#e9561f",
+   "cerceve": "#d3a68f",
+   "art": [
+    "#ffb27a",
+    "#f2602a",
+    "#7c1f12",
+    "#ffe3c2"
+   ]
+  },
+  "kum": {
+   "ad": "Kum",
+   "govde": "#d9c29a",
+   "cerceve": "#c7b48f",
+   "art": [
+    "#f0dfb8",
+    "#d8a857",
+    "#7a4a1d",
+    "#2e6d78"
+   ]
+  },
+  "gece": {
+   "ad": "Gece",
+   "govde": "#1a1e36",
+   "cerceve": "#4a5072",
+   "art": [
+    "#0a0d20",
+    "#2b3270",
+    "#8c93d9",
+    "#f5c84b"
+   ]
+  },
+  "sis": {
+   "ad": "Sis",
+   "govde": "#b9c0c4",
+   "cerceve": "#a3aaae",
+   "art": [
+    "#e3e8ea",
+    "#9eadb5",
+    "#4a5c66",
+    "#f5c84b"
+   ]
+  },
+  "zeytin": {
+   "ad": "Zeytin",
+   "govde": "#6c7346",
+   "cerceve": "#8a8d6c",
+   "art": [
+    "#dcddb0",
+    "#8a9250",
+    "#353c1c",
+    "#ff8a4c"
+   ]
+  },
+  "nar": {
+   "ad": "Nar",
+   "govde": "#8e1f34",
+   "cerceve": "#b0868b",
+   "art": [
+    "#f7b7a8",
+    "#c7344b",
+    "#4b0e1e",
+    "#f5c84b"
+   ]
+  },
+  "tuz": {
+   "ad": "Tuz",
+   "govde": "#f1f0ec",
+   "cerceve": "#d5d3cd",
+   "art": [
+    "#f7f4ee",
+    "#e0b9be",
+    "#a5647c",
+    "#2e6d78"
+   ]
+  },
+  "kursun": {
+   "ad": "Kurşun",
+   "govde": "#4b5158",
+   "cerceve": "#7b8188",
+   "art": [
+    "#2a3038",
+    "#59677a",
+    "#c4ceda",
+    "#ff5a1f"
+   ]
+  }
+ },
+ "kategoriler": [
+  {
+   "id": "telefon",
+   "ad": "Telefonlar",
+   "kisa": "Telefon",
+   "ozellikler": [
+    {
+     "k": "ekran",
+     "ad": "Ekran boyutu",
+     "grup": "Ekran",
+     "birim": " inç"
+    },
+    {
+     "k": "panel",
+     "ad": "Panel",
+     "grup": "Ekran"
+    },
+    {
+     "k": "hz",
+     "ad": "Yenileme hızı",
+     "grup": "Ekran",
+     "birim": " Hz",
+     "iyi": "yuksek",
+     "maks": 165
+    },
+    {
+     "k": "nit",
+     "ad": "En yüksek parlaklık",
+     "grup": "Ekran",
+     "birim": " nit",
+     "iyi": "yuksek",
+     "maks": 3400
+    },
+    {
+     "k": "islemci",
+     "ad": "İşlemci",
+     "grup": "Performans"
+    },
+    {
+     "k": "ram",
+     "ad": "Bellek",
+     "grup": "Performans",
+     "birim": " GB",
+     "iyi": "yuksek",
+     "maks": 16
+    },
+    {
+     "k": "ana",
+     "ad": "Ana kamera",
+     "grup": "Kamera",
+     "birim": " MP",
+     "iyi": "yuksek",
+     "maks": 200
+    },
+    {
+     "k": "tele",
+     "ad": "Telefoto",
+     "grup": "Kamera"
+    },
+    {
+     "k": "genis",
+     "ad": "Ultra geniş",
+     "grup": "Kamera"
+    },
+    {
+     "k": "on",
+     "ad": "Ön kamera",
+     "grup": "Kamera",
+     "birim": " MP"
+    },
+    {
+     "k": "mah",
+     "ad": "Batarya",
+     "grup": "Batarya",
+     "birim": " mAh",
+     "iyi": "yuksek",
+     "maks": 5600
+    },
+    {
+     "k": "video",
+     "ad": "Video oynatma",
+     "grup": "Batarya",
+     "birim": " saat",
+     "iyi": "yuksek",
+     "maks": 34
+    },
+    {
+     "k": "watt",
+     "ad": "Kablolu şarj",
+     "grup": "Batarya",
+     "birim": " W",
+     "iyi": "yuksek",
+     "maks": 80
+    },
+    {
+     "k": "gram",
+     "ad": "Ağırlık",
+     "grup": "Gövde",
+     "birim": " g",
+     "iyi": "dusuk",
+     "maks": 260
+    },
+    {
+     "k": "kalinlik",
+     "ad": "Kalınlık",
+     "grup": "Gövde",
+     "birim": " mm",
+     "iyi": "dusuk",
+     "maks": 12
+    },
+    {
+     "k": "koruma",
+     "ad": "Su ve toz",
+     "grup": "Gövde"
+    },
+    {
+     "k": "destek",
+     "ad": "Güncelleme desteği",
+     "grup": "Gövde",
+     "birim": " yıl",
+     "iyi": "yuksek",
+     "maks": 8
+    }
+   ]
+  },
+  {
+   "id": "tablet",
+   "ad": "Tabletler",
+   "kisa": "Tablet",
+   "ozellikler": [
+    {
+     "k": "ekran",
+     "ad": "Ekran boyutu",
+     "grup": "Ekran",
+     "birim": " inç"
+    },
+    {
+     "k": "panel",
+     "ad": "Panel",
+     "grup": "Ekran"
+    },
+    {
+     "k": "hz",
+     "ad": "Yenileme hızı",
+     "grup": "Ekran",
+     "birim": " Hz",
+     "iyi": "yuksek",
+     "maks": 144
+    },
+    {
+     "k": "islemci",
+     "ad": "İşlemci",
+     "grup": "Performans"
+    },
+    {
+     "k": "ram",
+     "ad": "Bellek",
+     "grup": "Performans",
+     "birim": " GB",
+     "iyi": "yuksek",
+     "maks": 16
+    },
+    {
+     "k": "kalem",
+     "ad": "Kalem",
+     "grup": "Kullanım"
+    },
+    {
+     "k": "hoparlor",
+     "ad": "Hoparlör",
+     "grup": "Kullanım"
+    },
+    {
+     "k": "video",
+     "ad": "Video oynatma",
+     "grup": "Batarya",
+     "birim": " saat",
+     "iyi": "yuksek",
+     "maks": 18
+    },
+    {
+     "k": "watt",
+     "ad": "Kablolu şarj",
+     "grup": "Batarya",
+     "birim": " W",
+     "iyi": "yuksek",
+     "maks": 65
+    },
+    {
+     "k": "gram",
+     "ad": "Ağırlık",
+     "grup": "Gövde",
+     "birim": " g",
+     "iyi": "dusuk",
+     "maks": 700
+    },
+    {
+     "k": "kalinlik",
+     "ad": "Kalınlık",
+     "grup": "Gövde",
+     "birim": " mm",
+     "iyi": "dusuk",
+     "maks": 8
+    }
+   ]
+  },
+  {
+   "id": "bilgisayar",
+   "ad": "Bilgisayarlar",
+   "kisa": "Bilgisayar",
+   "ozellikler": [
+    {
+     "k": "ekran",
+     "ad": "Ekran boyutu",
+     "grup": "Ekran",
+     "birim": " inç"
+    },
+    {
+     "k": "panel",
+     "ad": "Panel",
+     "grup": "Ekran"
+    },
+    {
+     "k": "hz",
+     "ad": "Yenileme hızı",
+     "grup": "Ekran",
+     "birim": " Hz",
+     "iyi": "yuksek",
+     "maks": 165
+    },
+    {
+     "k": "islemci",
+     "ad": "İşlemci",
+     "grup": "Performans"
+    },
+    {
+     "k": "cekirdek",
+     "ad": "Çekirdek",
+     "grup": "Performans",
+     "iyi": "yuksek",
+     "maks": 16
+    },
+    {
+     "k": "ram",
+     "ad": "Bellek",
+     "grup": "Performans",
+     "birim": " GB",
+     "iyi": "yuksek",
+     "maks": 32
+    },
+    {
+     "k": "port",
+     "ad": "Bağlantılar",
+     "grup": "Kullanım"
+    },
+    {
+     "k": "video",
+     "ad": "Video oynatma",
+     "grup": "Batarya",
+     "birim": " saat",
+     "iyi": "yuksek",
+     "maks": 26
+    },
+    {
+     "k": "gram",
+     "ad": "Ağırlık",
+     "grup": "Gövde",
+     "birim": " g",
+     "iyi": "dusuk",
+     "maks": 1700
+    },
+    {
+     "k": "kalinlik",
+     "ad": "Kalınlık",
+     "grup": "Gövde",
+     "birim": " mm",
+     "iyi": "dusuk",
+     "maks": 17
+    }
+   ]
+  },
+  {
+   "id": "saat",
+   "ad": "Saatler",
+   "kisa": "Saat",
+   "ozellikler": [
+    {
+     "k": "kasa",
+     "ad": "Kasa",
+     "grup": "Gövde",
+     "birim": " mm"
+    },
+    {
+     "k": "malzeme",
+     "ad": "Malzeme",
+     "grup": "Gövde"
+    },
+    {
+     "k": "gram",
+     "ad": "Ağırlık",
+     "grup": "Gövde",
+     "birim": " g",
+     "iyi": "dusuk",
+     "maks": 60
+    },
+    {
+     "k": "nit",
+     "ad": "En yüksek parlaklık",
+     "grup": "Ekran",
+     "birim": " nit",
+     "iyi": "yuksek",
+     "maks": 3000
+    },
+    {
+     "k": "gun",
+     "ad": "Batarya ömrü",
+     "grup": "Batarya",
+     "birim": " gün",
+     "iyi": "yuksek",
+     "maks": 9
+    },
+    {
+     "k": "gps",
+     "ad": "Konum",
+     "grup": "Sensörler"
+    },
+    {
+     "k": "sensor",
+     "ad": "Diğer sensörler",
+     "grup": "Sensörler"
+    },
+    {
+     "k": "su",
+     "ad": "Suya dayanım",
+     "grup": "Gövde",
+     "birim": " m",
+     "iyi": "yuksek",
+     "maks": 100
+    }
+   ]
+  },
+  {
+   "id": "ses",
+   "ad": "Ses",
+   "kisa": "Ses",
+   "ozellikler": [
+    {
+     "k": "tip",
+     "ad": "Tip",
+     "grup": "Genel"
+    },
+    {
+     "k": "engelleme",
+     "ad": "Gürültü engelleme",
+     "grup": "Ses",
+     "birim": " dB",
+     "iyi": "yuksek",
+     "maks": 48
+    },
+    {
+     "k": "surucu",
+     "ad": "Sürücü",
+     "grup": "Ses",
+     "birim": " mm"
+    },
+    {
+     "k": "mikrofon",
+     "ad": "Mikrofon",
+     "grup": "Ses",
+     "iyi": "yuksek",
+     "maks": 8
+    },
+    {
+     "k": "saatu",
+     "ad": "Tek şarjla",
+     "grup": "Batarya",
+     "birim": " saat",
+     "iyi": "yuksek",
+     "maks": 60
+    },
+    {
+     "k": "toplam",
+     "ad": "Kutuyla toplam",
+     "grup": "Batarya",
+     "birim": " saat",
+     "iyi": "yuksek",
+     "maks": 60
+    },
+    {
+     "k": "gram",
+     "ad": "Ağırlık",
+     "grup": "Gövde",
+     "birim": " g"
+    },
+    {
+     "k": "koruma",
+     "ad": "Su ve toz",
+     "grup": "Gövde"
+    }
+   ]
+  },
+  {
+   "id": "tv",
+   "ad": "Televizyonlar",
+   "kisa": "TV",
+   "ozellikler": [
+    {
+     "k": "ekran",
+     "ad": "Ekran boyutu",
+     "grup": "Ekran",
+     "birim": " inç"
+    },
+    {
+     "k": "panel",
+     "ad": "Panel",
+     "grup": "Ekran"
+    },
+    {
+     "k": "hz",
+     "ad": "Yenileme hızı",
+     "grup": "Ekran",
+     "birim": " Hz",
+     "iyi": "yuksek",
+     "maks": 165
+    },
+    {
+     "k": "nit",
+     "ad": "En yüksek parlaklık",
+     "grup": "Ekran",
+     "birim": " nit",
+     "iyi": "yuksek",
+     "maks": 3000
+    },
+    {
+     "k": "hoparlor",
+     "ad": "Hoparlör",
+     "grup": "Ses"
+    },
+    {
+     "k": "port",
+     "ad": "Bağlantılar",
+     "grup": "Kullanım"
+    },
+    {
+     "k": "kalinlik",
+     "ad": "Kalınlık",
+     "grup": "Gövde",
+     "birim": " mm",
+     "iyi": "dusuk",
+     "maks": 45
+    }
+   ]
+  }
+ ],
+ "urunler": [
+  {
+   "id": "poyraz-12",
+   "ad": "Poyraz 12",
+   "kuvvet": 12,
+   "kategori": "telefon",
+   "ruzgar": "Poyraz",
+   "yon": 45,
+   "hava": "poyraz",
+   "usd": 1899,
+   "slogan": "Kuzeydoğudan gelen en sert telefonumuz.",
+   "tanitim": "Çapraz üçlü kamera, 6,8 inç ekran ve iki güne yaklaşan batarya. Yaptığımız en güçlü telefon.",
+   "renkler": [
+    "buz",
+    "petrol",
+    "ikaz",
+    "gece"
+   ],
+   "secenekAdi": "Depolama",
+   "secenekler": [
+    {
+     "ad": "256 GB",
+     "fark": 0
+    },
+    {
+     "ad": "512 GB",
+     "fark": 150
+    },
+    {
+     "ad": "1 TB",
+     "fark": 380
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "Kamera neden çapraz?",
+     "metin": "Üç mercek 45 derecelik tek hatta dizili. Telefonu yatay da tutsan dikey de, parmağın merceğe değmiyor ve geniş açıyla telefoto arasındaki geçiş aynı eksende kalıyor."
+    },
+    {
+     "baslik": "Güneşin altında da okunuyor",
+     "metin": "Ekran açık havada 3.400 nit parlaklığa çıkıyor. Haritaya bakmak için gölge aramıyorsun."
+    },
+    {
+     "baslik": "Prize 19 dakika",
+     "metin": "80 W kablolu şarj, boş bataryayı 19 dakikada yarıya getiriyor. Kablosuz şarj 25 W."
+    }
+   ],
+   "spec": {
+    "ekran": "6,8",
+    "panel": "LTPO OLED, 1–165 Hz",
+    "hz": 165,
+    "nit": 3400,
+    "islemci": "N4 Pro, 8 çekirdek",
+    "ram": 16,
+    "ana": 200,
+    "tele": "50 MP, 5x optik",
+    "genis": "50 MP, 120°",
+    "on": "32",
+    "mah": 5600,
+    "video": 34,
+    "watt": 80,
+    "gram": 226,
+    "kalinlik": "8,2",
+    "koruma": "IP69",
+    "destek": 8
+   },
+   "model": {
+    "tip": "telefon",
+    "w": 0.78,
+    "h": 1.64,
+    "d": 0.082,
+    "mercek": 3
+   }
+  },
+  {
+   "id": "poyraz-8",
+   "ad": "Poyraz 8",
+   "kuvvet": 8,
+   "kategori": "telefon",
+   "ruzgar": "Poyraz",
+   "yon": 45,
+   "hava": "poyraz",
+   "usd": 1199,
+   "slogan": "Tek elle tutulan fırtına.",
+   "tanitim": "Aynı çapraz kamera hattı, 6,2 inç gövdede. Cebe giren ama geri adım atmayan model.",
+   "renkler": [
+    "petrol",
+    "tuz",
+    "nar"
+   ],
+   "secenekAdi": "Depolama",
+   "secenekler": [
+    {
+     "ad": "256 GB",
+     "fark": 0
+    },
+    {
+     "ad": "512 GB",
+     "fark": 150
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "Küçük, ama eksik değil",
+     "metin": "6,2 inç ekranla 171 gram. Başparmağın ekranın üst köşesine yetişiyor."
+    },
+    {
+     "baslik": "İki mercek, üç uzaklık",
+     "metin": "50 MP ana sensörün ortası 2x telefoto gibi çalışıyor. Üçüncü merceğe yer ayırmadan yakınlaşıyorsun."
+    },
+    {
+     "baslik": "Bir gün rahat",
+     "metin": "4.700 mAh batarya 27 saat video oynatıyor. Akşam eve döndüğünde hâlâ şarjın var."
+    }
+   ],
+   "spec": {
+    "ekran": "6,2",
+    "panel": "LTPO OLED, 1–120 Hz",
+    "hz": 120,
+    "nit": 2800,
+    "islemci": "N4, 8 çekirdek",
+    "ram": 12,
+    "ana": 50,
+    "tele": "2x, sensör kırpma",
+    "genis": "12 MP, 118°",
+    "on": "12",
+    "mah": 4700,
+    "video": 27,
+    "watt": 50,
+    "gram": 171,
+    "kalinlik": "7,8",
+    "koruma": "IP68",
+    "destek": 8
+   },
+   "model": {
+    "tip": "telefon",
+    "w": 0.71,
+    "h": 1.47,
+    "d": 0.08,
+    "mercek": 2
+   }
+  },
+  {
+   "id": "poyraz-5",
+   "ad": "Poyraz 5",
+   "kuvvet": 5,
+   "kategori": "telefon",
+   "ruzgar": "Poyraz",
+   "yon": 45,
+   "hava": "poyraz",
+   "usd": 549,
+   "slogan": "Her güne yetecek kadar rüzgâr.",
+   "tanitim": "Büyük ekran, büyük batarya, sade gövde. İlk telefon için de ikinci telefon için de doğru başlangıç.",
+   "renkler": [
+    "sis",
+    "zeytin",
+    "ikaz"
+   ],
+   "secenekAdi": "Depolama",
+   "secenekler": [
+    {
+     "ad": "128 GB",
+     "fark": 0
+    },
+    {
+     "ad": "256 GB",
+     "fark": 60
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "En uzun soluklusu",
+     "metin": "5.200 mAh batarya ve verimli işlemci birlikte 31 saat video oynatıyor."
+    },
+    {
+     "baslik": "Düşmekten korkmuyor",
+     "metin": "Alüminyum çerçevenin köşelerinde darbe emen bir iç katman var. Cam yerine mat polimer arka yüzey kullandık."
+    },
+    {
+     "baslik": "Altı yıl güncel",
+     "metin": "2032 sonuna kadar güvenlik güncellemesi alıyor."
+    }
+   ],
+   "spec": {
+    "ekran": "6,6",
+    "panel": "OLED",
+    "hz": 120,
+    "nit": 1900,
+    "islemci": "N2, 8 çekirdek",
+    "ram": 8,
+    "ana": 50,
+    "tele": "Yok",
+    "genis": "8 MP, 112°",
+    "on": "12",
+    "mah": 5200,
+    "video": 31,
+    "watt": 33,
+    "gram": 194,
+    "kalinlik": "8,1",
+    "koruma": "IP65",
+    "destek": 6
+   },
+   "model": {
+    "tip": "telefon",
+    "w": 0.765,
+    "h": 1.6,
+    "d": 0.084,
+    "mercek": 2,
+    "mat": true
+   }
+  },
+  {
+   "id": "lodos-10",
+   "ad": "Lodos 10",
+   "kuvvet": 10,
+   "kategori": "telefon",
+   "ruzgar": "Lodos",
+   "yon": 225,
+   "hava": "lodos",
+   "usd": 2199,
+   "slogan": "Bir lodos eser, ekran ikiye katlanır.",
+   "tanitim": "Kapalıyken 6,3 inç telefon, açıkken 8,1 inç tablet. Güneybatıdan gelen katlanabilir.",
+   "renkler": [
+    "ikaz",
+    "kum",
+    "petrol"
+   ],
+   "secenekAdi": "Depolama",
+   "secenekler": [
+    {
+     "ad": "512 GB",
+     "fark": 0
+    },
+    {
+     "ad": "1 TB",
+     "fark": 230
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "Menteşede iz yok denecek kadar az",
+     "metin": "Damla biçimli menteşe ekranı bükmüyor, yuvarlıyor. Parmağını gezdirdiğinde kat yerini aramak zorunda kalıyorsun."
+    },
+    {
+     "baslik": "Yarım açık da çalışıyor",
+     "metin": "Masaya L biçiminde koy: üst yarıda görüntülü görüşme, alt yarıda notların."
+    },
+    {
+     "baslik": "Kapalıyken gerçek telefon",
+     "metin": "Dış ekran dar bir şerit değil. 6,3 inç ve alışık olduğun oranda."
+    }
+   ],
+   "spec": {
+    "ekran": "8,1 / 6,3",
+    "panel": "Katlanır LTPO OLED",
+    "hz": 120,
+    "nit": 2600,
+    "islemci": "N4 Pro, 8 çekirdek",
+    "ram": 16,
+    "ana": 50,
+    "tele": "10 MP, 3x optik",
+    "genis": "12 MP, 120°",
+    "on": "12",
+    "mah": 4900,
+    "video": 24,
+    "watt": 45,
+    "gram": 231,
+    "kalinlik": "9,4",
+    "koruma": "IP58",
+    "destek": 8
+   },
+   "model": {
+    "tip": "katlanir",
+    "w": 1.5,
+    "h": 1.56,
+    "d": 0.05
+   }
+  },
+  {
+   "id": "imbat-11",
+   "ad": "İmbat 11",
+   "kuvvet": 11,
+   "kategori": "tablet",
+   "ruzgar": "İmbat",
+   "yon": 270,
+   "hava": "imbat",
+   "usd": 1099,
+   "slogan": "Denizden esen geniş ekran.",
+   "tanitim": "12,9 inç mat ekran ve kutudan çıkan kalemle çizim, not ve film için.",
+   "renkler": [
+    "petrol",
+    "sis",
+    "kum"
+   ],
+   "secenekAdi": "Depolama",
+   "secenekler": [
+    {
+     "ad": "256 GB",
+     "fark": 0
+    },
+    {
+     "ad": "512 GB",
+     "fark": 140
+    },
+    {
+     "ad": "1 TB",
+     "fark": 340
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "Kâğıda yakın",
+     "metin": "Mat kaplama hem yansımayı kesiyor hem kalem ucuna hafif bir direnç veriyor."
+    },
+    {
+     "baslik": "Kalem kutuda",
+     "metin": "Ayrı satmıyoruz. Mıknatısla sağ kenara tutunuyor ve orada şarj oluyor."
+    },
+    {
+     "baslik": "Klavye takınca bilgisayar",
+     "metin": "Pencereler yan yana duruyor, harici ekrana 4K görüntü veriyor."
+    }
+   ],
+   "spec": {
+    "ekran": "12,9",
+    "panel": "Mat OLED",
+    "hz": 144,
+    "islemci": "N4 Pro, 8 çekirdek",
+    "ram": 16,
+    "kalem": "Kutuda",
+    "hoparlor": "4 adet",
+    "video": 16,
+    "watt": 65,
+    "gram": 560,
+    "kalinlik": "5,3"
+   },
+   "model": {
+    "tip": "tablet",
+    "w": 1.62,
+    "h": 2.18,
+    "d": 0.056,
+    "kalem": true
+   }
+  },
+  {
+   "id": "imbat-7",
+   "ad": "İmbat 7",
+   "kuvvet": 7,
+   "kategori": "tablet",
+   "ruzgar": "İmbat",
+   "yon": 270,
+   "hava": "imbat",
+   "usd": 499,
+   "slogan": "Kanepeyle mutfak arası.",
+   "tanitim": "10,4 inç, hafif ve 18 saat dayanıyor. Dizi, tarif ve çocukların ödevi için.",
+   "renkler": [
+    "buz",
+    "zeytin",
+    "nar"
+   ],
+   "secenekAdi": "Depolama",
+   "secenekler": [
+    {
+     "ad": "128 GB",
+     "fark": 0
+    },
+    {
+     "ad": "256 GB",
+     "fark": 70
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "18 saat",
+     "metin": "Uzun uçuşta da hafta sonunda da priz aramıyorsun."
+    },
+    {
+     "baslik": "Çocuk modu",
+     "metin": "Süre sınırı ve içerik seçimi tek ekranda. Çıkmak için senin parmak izin gerekiyor."
+    },
+    {
+     "baslik": "438 gram",
+     "metin": "Tek elle tutup okumak için yeterince hafif."
+    }
+   ],
+   "spec": {
+    "ekran": "10,4",
+    "panel": "LCD",
+    "hz": 90,
+    "islemci": "N2, 8 çekirdek",
+    "ram": 8,
+    "kalem": "Ayrı satılır",
+    "hoparlor": "2 adet",
+    "video": 18,
+    "watt": 33,
+    "gram": 438,
+    "kalinlik": "6,4"
+   },
+   "model": {
+    "tip": "tablet",
+    "w": 1.4,
+    "h": 2.0,
+    "d": 0.064,
+    "kalem": false
+   }
+  },
+  {
+   "id": "karayel-12",
+   "ad": "Karayel 12",
+   "kuvvet": 12,
+   "kategori": "bilgisayar",
+   "ruzgar": "Karayel",
+   "yon": 315,
+   "hava": "karayel",
+   "usd": 2499,
+   "slogan": "Kuzeybatıdan gelen iş gücü.",
+   "tanitim": "16 inç, 16 çekirdek. Kurgu, 3D ve kod derleme için; fan sesi olmadan.",
+   "renkler": [
+    "kursun",
+    "gece",
+    "sis"
+   ],
+   "secenekAdi": "Yapılandırma",
+   "secenekler": [
+    {
+     "ad": "32 GB / 1 TB",
+     "fark": 0
+    },
+    {
+     "ad": "32 GB / 2 TB",
+     "fark": 260
+    },
+    {
+     "ad": "64 GB / 4 TB",
+     "fark": 780
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "Hava, klavyeden giriyor",
+     "metin": "Soğuk hava tuşların arasından alınıp arka kenardan veriliyor. Masayı değil, işlemciyi soğutuyor."
+    },
+    {
+     "baslik": "26 saat",
+     "metin": "Fişe takılı değilken de aynı hızda. Güç modunu düşürmüyoruz."
+    },
+    {
+     "baslik": "Dönüştürücü taşıma",
+     "metin": "HDMI, SD kart ve üç USB-C girişi gövdenin üstünde."
+    }
+   ],
+   "spec": {
+    "ekran": "16",
+    "panel": "OLED, 3.2K",
+    "hz": 165,
+    "islemci": "N4 Maks",
+    "cekirdek": 16,
+    "ram": 32,
+    "port": "3 USB-C, HDMI, SD",
+    "video": 26,
+    "gram": 1640,
+    "kalinlik": "15,8"
+   },
+   "model": {
+    "tip": "bilgisayar",
+    "w": 2.9,
+    "h": 1.98,
+    "d": 0.075
+   }
+  },
+  {
+   "id": "karayel-8",
+   "ad": "Karayel 8",
+   "kuvvet": 8,
+   "kategori": "bilgisayar",
+   "ruzgar": "Karayel",
+   "yon": 315,
+   "hava": "karayel",
+   "usd": 1399,
+   "slogan": "Sırt çantasında unutulan bilgisayar.",
+   "tanitim": "13,6 inç ve 1,12 kilo. Fansız gövde, tam gün batarya.",
+   "renkler": [
+    "buz",
+    "petrol",
+    "nar"
+   ],
+   "secenekAdi": "Yapılandırma",
+   "secenekler": [
+    {
+     "ad": "16 GB / 512 GB",
+     "fark": 0
+    },
+    {
+     "ad": "16 GB / 1 TB",
+     "fark": 180
+    },
+    {
+     "ad": "24 GB / 1 TB",
+     "fark": 320
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "Fanı yok",
+     "metin": "Kütüphanede de kayıtta da sessiz. Isıyı gövdenin tamamı dağıtıyor."
+    },
+    {
+     "baslik": "1,12 kilo",
+     "metin": "Kalın bir kitaptan hafif."
+    },
+    {
+     "baslik": "Kapağı aç, hazır",
+     "metin": "Uykudan uyanması bir saniyenin altında."
+    }
+   ],
+   "spec": {
+    "ekran": "13,6",
+    "panel": "OLED, 2.8K",
+    "hz": 120,
+    "islemci": "N4",
+    "cekirdek": 8,
+    "ram": 16,
+    "port": "2 USB-C",
+    "video": 21,
+    "gram": 1120,
+    "kalinlik": "11,9"
+   },
+   "model": {
+    "tip": "bilgisayar",
+    "w": 2.5,
+    "h": 1.74,
+    "d": 0.06
+   }
+  },
+  {
+   "id": "yildiz-9",
+   "ad": "Yıldız 9",
+   "kuvvet": 9,
+   "kategori": "saat",
+   "ruzgar": "Yıldız",
+   "yon": 0,
+   "hava": "yildiz",
+   "usd": 449,
+   "slogan": "Kuzeyi hep bilen saat.",
+   "tanitim": "Titanyum kasa, dönen pusula çerçevesi ve dokuz gün batarya. Dağ, deniz ve pazartesi için.",
+   "renkler": [
+    "kum",
+    "gece",
+    "ikaz"
+   ],
+   "secenekAdi": "Kordon",
+   "secenekler": [
+    {
+     "ad": "Silikon kordon",
+     "fark": 0
+    },
+    {
+     "ad": "Örgü kordon",
+     "fark": 30
+    },
+    {
+     "ad": "Titanyum kordon",
+     "fark": 190
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "Çerçeve gerçekten dönüyor",
+     "metin": "72 dişli pusula çerçevesi menüleri kaydırıyor. Eldivenle de ıslak elle de çalışıyor."
+    },
+    {
+     "baslik": "Dokuz gün",
+     "metin": "Her gece şarja takılan saatlerden değil. Sürekli konumla 60 saat gidiyor."
+    },
+    {
+     "baslik": "Şebeke yoksa da yol var",
+     "metin": "Çift bant konum ve çevrimdışı harita telefonsuz yön buluyor."
+    }
+   ],
+   "spec": {
+    "kasa": "47",
+    "malzeme": "Titanyum, safir cam",
+    "gram": 52,
+    "nit": 3000,
+    "gun": 9,
+    "gps": "Çift bant",
+    "sensor": "Pusula, barometre, nabız",
+    "su": 100
+   },
+   "model": {
+    "tip": "saat",
+    "kalin": true
+   }
+  },
+  {
+   "id": "yildiz-5",
+   "ad": "Yıldız 5",
+   "kuvvet": 5,
+   "kategori": "saat",
+   "ruzgar": "Yıldız",
+   "yon": 0,
+   "hava": "yildiz",
+   "usd": 229,
+   "slogan": "Gece gündüz bilekte.",
+   "tanitim": "31 gram alüminyum kasa. Uyurken bile fark etmiyorsun.",
+   "renkler": [
+    "tuz",
+    "petrol",
+    "nar"
+   ],
+   "secenekAdi": "Kordon",
+   "secenekler": [
+    {
+     "ad": "Silikon kordon",
+     "fark": 0
+    },
+    {
+     "ad": "Örgü kordon",
+     "fark": 30
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "31 gram",
+     "metin": "Kordon hariç ağırlığı altı madeni liradan az."
+    },
+    {
+     "baslik": "Beş gün",
+     "metin": "Yirmi dakikalık şarj bir güne yetiyor."
+    },
+    {
+     "baslik": "Telefonun yerine",
+     "metin": "Ödeme, müzik ve bildirimler bilekte. Koşuya telefonsuz çıkabilirsin."
+    }
+   ],
+   "spec": {
+    "kasa": "42",
+    "malzeme": "Alüminyum",
+    "gram": 31,
+    "nit": 2000,
+    "gun": 5,
+    "gps": "Tek bant",
+    "sensor": "Nabız, ivme",
+    "su": 50
+   },
+   "model": {
+    "tip": "saat",
+    "kalin": false
+   }
+  },
+  {
+   "id": "meltem-3",
+   "ad": "Meltem 3",
+   "kuvvet": 3,
+   "kategori": "ses",
+   "ruzgar": "Meltem",
+   "yon": 110,
+   "hava": "meltem",
+   "usd": 179,
+   "slogan": "Yaz esintisi kadar hafif.",
+   "tanitim": "4,4 gramlık kulaklık. Gürültüyü alıyor, rüzgâr sesini de.",
+   "renkler": [
+    "tuz",
+    "petrol",
+    "ikaz"
+   ],
+   "secenekAdi": "Kutu",
+   "secenekler": [
+    {
+     "ad": "Standart kutu",
+     "fark": 0
+    },
+    {
+     "ad": "Kablosuz şarjlı kutu",
+     "fark": 25
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "Rüzgârda konuş",
+     "metin": "Mikrofonlar örgü bir siperin arkasında. Vapurun açık katında bile sesin net gidiyor."
+    },
+    {
+     "baslik": "4,4 gram",
+     "metin": "Bir saat sonra kulağında olduğunu unutuyorsun."
+    },
+    {
+     "baslik": "Tak, çalsın",
+     "metin": "Kutuyu açınca telefonuna bağlanıyor, çıkarınca duruyor."
+    }
+   ],
+   "spec": {
+    "tip": "Kulak içi",
+    "engelleme": 42,
+    "surucu": "11",
+    "mikrofon": 6,
+    "saatu": 8,
+    "toplam": 36,
+    "gram": "4,4 (tek)",
+    "koruma": "IP57"
+   },
+   "model": {
+    "tip": "kulaklik"
+   }
+  },
+  {
+   "id": "meltem-6",
+   "ad": "Meltem 6",
+   "kuvvet": 6,
+   "kategori": "ses",
+   "ruzgar": "Meltem",
+   "yon": 110,
+   "hava": "meltem",
+   "usd": 349,
+   "slogan": "Kapat gözünü, oda değişsin.",
+   "tanitim": "Kulak üstü model. 60 saat batarya ve değiştirilebilir yastıklar.",
+   "renkler": [
+    "kum",
+    "gece",
+    "zeytin"
+   ],
+   "secenekAdi": "Yastık",
+   "secenekler": [
+    {
+     "ad": "Kumaş yastık",
+     "fark": 0
+    },
+    {
+     "ad": "Deri yastık",
+     "fark": 35
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "48 dB sessizlik",
+     "metin": "Uçak motorunu fısıltıya indiriyor."
+    },
+    {
+     "baslik": "60 saat",
+     "metin": "İstanbul’dan Tokyo’ya gidip dönersin, yine de çalar."
+    },
+    {
+     "baslik": "Tamir edilebilir",
+     "metin": "Yastık, kablo ve batarya evde değişiyor. Yedekleri satıyoruz."
+    }
+   ],
+   "spec": {
+    "tip": "Kulak üstü",
+    "engelleme": 48,
+    "surucu": "40",
+    "mikrofon": 8,
+    "saatu": 60,
+    "toplam": 60,
+    "gram": "254",
+    "koruma": "IPX4"
+   },
+   "model": {
+    "tip": "kulakustu"
+   }
+  },
+  {
+   "id": "samyeli-10",
+   "ad": "Samyeli 10",
+   "kuvvet": 10,
+   "kategori": "tv",
+   "ruzgar": "Samyeli",
+   "yon": 180,
+   "hava": "samyeli",
+   "usd": 2299,
+   "slogan": "Güneyden gelen sıcak görüntü.",
+   "tanitim": "Mat OLED panel, gündüz de siyahı siyah gösteriyor. Kablolar tek ince hatla dışarıda.",
+   "renkler": [
+    "kursun",
+    "kum"
+   ],
+   "secenekAdi": "Boyut",
+   "secenekler": [
+    {
+     "ad": "55 inç",
+     "fark": 0
+    },
+    {
+     "ad": "65 inç",
+     "fark": 600
+    },
+    {
+     "ad": "77 inç",
+     "fark": 1500
+    }
+   ],
+   "one_cikan": [
+    {
+     "baslik": "Karşında pencere olsa da",
+     "metin": "Mat yüzey lambayı ve pencereyi yansıtmıyor. Perdeyi kapatmak zorunda değilsin."
+    },
+    {
+     "baslik": "Tek kablo",
+     "metin": "Bütün girişler ayrı bir kutuda. Televizyona yalnızca ince, saydam bir kablo gidiyor."
+    },
+    {
+     "baslik": "Kapalıyken duvar",
+     "metin": "Film bitince duvarının rengini alıyor ya da seçtiğin görseli gösteriyor."
+    }
+   ],
+   "spec": {
+    "ekran": "55 / 65 / 77",
+    "panel": "Mat OLED, 4K",
+    "hz": 165,
+    "nit": 3000,
+    "hoparlor": "4.2.2 kanal, 80 W",
+    "port": "4 HDMI 2.1, 3 USB",
+    "kalinlik": "9,8"
+   },
+   "model": {
+    "tip": "tv"
+   }
+  }
+ ]
+}
